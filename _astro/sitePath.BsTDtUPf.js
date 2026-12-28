@@ -1,0 +1,1 @@
+var e=`/newmoon-cabins/`.replace(/\/$/,``),t=t=>e+t;export{t};

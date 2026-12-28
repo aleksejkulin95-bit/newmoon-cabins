@@ -1,0 +1,1 @@
+var e={latitude:39,longitude:-114.2,elevationMeters:0,timeZone:`America/Los_Angeles`,year:2027,initialNight:`2027-01-07`};export{e as t};

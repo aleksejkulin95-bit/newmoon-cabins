@@ -1,0 +1,41 @@
+Newmoon Cabins | Sky data and star maps
+
+The adapted catalog (catalog.json), projected star maps, and static sky
+renders are licensed under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Stars
+HYG Database v4.1 by David Nash / Astronexus, CC BY-SA 4.0.
+https://github.com/astronexus/HYG-Database/tree/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/CURRENT
+https://github.com/astronexus/HYG-Database/blob/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/CURRENT/LICENSE
+We selected stars with Hipparcos IDs through visual magnitude 6.0 and three
+fainter line anchors. Each row gives the HIP number, J2000 right ascension
+in hours, declination in degrees, visual magnitude, B−V color index (null
+when missing), and the proper name where available.
+
+Constellations
+Stellarium Team, Modern sky culture, text and data, CC BY-SA 4.0.
+https://github.com/Stellarium/stellarium/tree/4cd71e16dfba3400df63aa184f8e866d143a95ba/skycultures/modern
+https://github.com/Stellarium/stellarium/blob/4cd71e16dfba3400df63aa184f8e866d143a95ba/skycultures/modern/description.md#license
+We extracted 88 Latin names and their line chains, keyed by HIP number.
+No Stellarium illustrations are included.
+
+To rebuild, place hygdata_v41.csv and modern/index.json (as index.json)
+from the linked revisions in one directory and run
+python3 scripts/catalog.py /path/to/directory
+from the repository root. The site uses this local copy without a network
+request to the source repositories.
+
+We project the data for eastern Nevada, style stars by magnitude and
+color, and select labels for the available space. Astronomy Engine by
+Don Cross computes the sky orientation and lunar ephemeris. The apparent
+size of the Moon is enlarged for readability. Diffuse light along the
+Milky Way, atmospheric scattering, and the distant ridgeline are artistic
+interpretations. The scene does not predict weather or visibility.
+
+Concept imagery
+ImageGen created the cabin views, high desert road, and foreground
+panorama for this fictional project. On the home page the mountain
+silhouette masks the calculated sky. The stars in the cabin images
+are illustrative and do not represent the selected date.
